@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-11-26T01:56:15.982138+00:00",
-  "total_processed": 16,
+  "last_updated": "2026-11-30T19:12:19.590485+00:00",
+  "total_processed": 17,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -19,7 +19,8 @@
     "ESY9B55yW9o",
     "7nbqYNwa1vQ",
     "cyqYGc97JTs",
-    "RJtgQYESGkI"
+    "RJtgQYESGkI",
+    "U_rv19xAXHk"
   ],
   "history": [
     {
@@ -1055,6 +1056,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "U_rv19xAXHk",
+      "title": "Ne laisse pas mon cœur vieillir : Garde moi brûlant d'amour pour Toi ! | COMMANDE AU MATIN",
+      "url": "https://www.youtube.com/watch?v=U_rv19xAXHk",
+      "processed_at": "2026-11-30T19:12:19.590411+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 74.0,
+          "hook": "LA VÉRITÉ SUR LE MARIAGE QUE PERSONNE N'OSE DIRE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.24,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 74.64,
+          "hook": "LA VÉRITÉ SUR LE MARIAGE QUE PERSONNE N'OSE DIRE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1131,6 +1166,9 @@
     "cyqYGc97JTs:clip_3",
     "RJtgQYESGkI:clip_1",
     "RJtgQYESGkI:clip_2",
-    "RJtgQYESGkI:clip_3"
+    "RJtgQYESGkI:clip_3",
+    "U_rv19xAXHk:clip_1",
+    "U_rv19xAXHk:clip_2",
+    "U_rv19xAXHk:clip_3"
   ]
 }
