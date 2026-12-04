@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-11-30T19:12:19.590485+00:00",
-  "total_processed": 17,
+  "last_updated": "2026-12-04T10:41:11.911932+00:00",
+  "total_processed": 18,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -20,7 +20,8 @@
     "7nbqYNwa1vQ",
     "cyqYGc97JTs",
     "RJtgQYESGkI",
-    "U_rv19xAXHk"
+    "U_rv19xAXHk",
+    "EP50ubfyk7M"
   ],
   "history": [
     {
@@ -1090,6 +1091,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "EP50ubfyk7M",
+      "title": "Dieu met un point final à toutes formes de stérilité | COMMANDE AU MATIN",
+      "url": "https://www.youtube.com/watch?v=EP50ubfyk7M",
+      "processed_at": "2026-12-04T10:41:11.911816+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 73.2,
+          "hook": "TU N'ES PAS NÉ POUR ACCOMPAGNER LES AUTRES 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 75.0,
+          "hook": "LE MIRACLE QUE TU ATTENDS ARRIVE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 74.4,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1169,6 +1204,9 @@
     "RJtgQYESGkI:clip_3",
     "U_rv19xAXHk:clip_1",
     "U_rv19xAXHk:clip_2",
-    "U_rv19xAXHk:clip_3"
+    "U_rv19xAXHk:clip_3",
+    "EP50ubfyk7M:clip_1",
+    "EP50ubfyk7M:clip_2",
+    "EP50ubfyk7M:clip_3"
   ]
 }
