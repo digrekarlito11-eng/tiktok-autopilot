@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T09:25:56.745247+00:00",
+  "last_updated": "2026-12-04T20:08:08.521596+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -1976,6 +1976,64 @@
           "privacy": "Tout le monde",
           "views": 0,
           "likes": 1,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-04T20:08:08.521596+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 115,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 0,
+        "total_likes": 1,
+        "total_comments": 0,
+        "avg_views": 0.0,
+        "median_views": 0.0,
+        "zero_view_count": 10,
+        "zero_view_ratio": 1.0,
+        "avg_duration_seconds": 73.8,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": -3,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 d'ouvrir la voix. J'appelle le ministère des anges d'amener les finances, d'amener la guérison, d'amener la provision financière,... Reçois cette parole dans ",
+          "date": "25 nov., 17:43",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 1,
+          "comments": 0
+        },
+        {
+          "title": "📖 il faut amener qu'il y a mort, il faut amener qu'il faut amener qu'il y a mort, il... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoin d",
+          "date": "4 déc., 10:41",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 Et comme je sais que tu as des témoignages, on casse qu'à la loi, j'allais la loi, le... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
+          "date": "4 déc., 10:36",
+          "duration": "01:15",
+          "duration_seconds": 75,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
           "comments": 0
         }
       ]
