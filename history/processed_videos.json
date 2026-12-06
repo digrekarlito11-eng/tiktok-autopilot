@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-12-04T10:41:11.911932+00:00",
-  "total_processed": 18,
+  "last_updated": "2026-12-06T17:14:05.992204+00:00",
+  "total_processed": 19,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -21,7 +21,8 @@
     "cyqYGc97JTs",
     "RJtgQYESGkI",
     "U_rv19xAXHk",
-    "EP50ubfyk7M"
+    "EP50ubfyk7M",
+    "gi-7eDu8onc"
   ],
   "history": [
     {
@@ -1125,6 +1126,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "gi-7eDu8onc",
+      "title": "MORNING COMMANDO",
+      "url": "https://www.youtube.com/watch?v=gi-7eDu8onc",
+      "processed_at": "2026-12-06T17:14:05.992126+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 74.72,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.0,
+          "hook": "CE CYCLE DE SOUFFRANCE DANS TA FAMILLE S'ARRÊTE AUJOURD'HUI 🔥",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 74.0,
+          "hook": "LE MIRACLE QUE TU ATTENDS ARRIVE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1207,6 +1242,9 @@
     "U_rv19xAXHk:clip_3",
     "EP50ubfyk7M:clip_1",
     "EP50ubfyk7M:clip_2",
-    "EP50ubfyk7M:clip_3"
+    "EP50ubfyk7M:clip_3",
+    "gi-7eDu8onc:clip_1",
+    "gi-7eDu8onc:clip_2",
+    "gi-7eDu8onc:clip_3"
   ]
 }
