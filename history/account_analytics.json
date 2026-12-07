@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T05:23:40.851172+00:00",
+  "last_updated": "2026-12-07T17:57:51.466697+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -2388,6 +2388,64 @@
     },
     {
       "timestamp": "2026-12-07T05:23:40.851172+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 118,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 0,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.0,
+        "median_views": 0.0,
+        "zero_view_count": 10,
+        "zero_view_ratio": 1.0,
+        "avg_duration_seconds": 73.9,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 Je voudrais partager ici un témoignage à la suite de mon exposition à commande de matin. Le vendredi... Reçois cette parole dans ta vie et partage-la à quelqu",
+          "date": "6 déc., 17:14",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 J'ai découvert qu'il pouvait s'agir des faits indésirables de mon traitement, et ces manifestations étaient très gênantes. Lors... Reçois cette parole dans ta",
+          "date": "6 déc., 17:09",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 Je ne calme à l'intelligence de mon passé, je ne calme à les blessures de mon passé, je... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a bes",
+          "date": "6 déc., 17:04",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T17:57:51.466697+00:00",
       "status": "critique",
       "kpis": {
         "publications_count": 118,
