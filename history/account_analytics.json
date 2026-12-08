@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T05:58:26.620404+00:00",
+  "last_updated": "2026-12-08T17:44:13.038794+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -2504,6 +2504,64 @@
     },
     {
       "timestamp": "2026-12-08T05:58:26.620404+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 121,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 0,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.0,
+        "median_views": 0.0,
+        "zero_view_count": 10,
+        "zero_view_ratio": 1.0,
+        "avg_duration_seconds": 74.1,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 c'est le Saint-Esprit qui a parlé. C'est l'esprit de Jésus qui a parlé. Et quand il dit il... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a ",
+          "date": "7 déc., 18:59",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 mélodie nouvelle, un cantique nouveau. Tu mets dans ma bouche dans ma bouche, tu mets dans ma bouche... Reçois cette parole dans ta vie et partage-la à quelqu",
+          "date": "7 déc., 18:54",
+          "duration": "01:15",
+          "duration_seconds": 75,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 douleur pas par les murus de Jésus, je suis guérie. Et jusqu'à la fin de la prière, même... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a be",
+          "date": "7 déc., 18:50",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T17:44:13.038794+00:00",
       "status": "critique",
       "kpis": {
         "publications_count": 121,
