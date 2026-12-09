@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T03:05:50.326376+00:00",
+  "last_updated": "2026-12-09T19:45:28.004808+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -2667,6 +2667,64 @@
         {
           "title": "📖 la miséricorde de Dieu sera manifestée par ma vie. par la coopért de tous mes enfants. Il y... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a",
           "date": "8 déc., 18:21",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T19:45:28.004808+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 127,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 0,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.0,
+        "median_views": 0.0,
+        "zero_view_count": 10,
+        "zero_view_ratio": 1.0,
+        "avg_duration_seconds": 74.0,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 avec la bénédiction des hommes. Mais si c'est pas ta bénédiction, elle n'aura pas de elle n'aura pas... Reçois cette parole dans ta vie et partage-la à quelqu",
+          "date": "9 déc., 04:34",
+          "duration": "01:13",
+          "duration_seconds": 73,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 qui a attendu longtemps et que Dieu a fait devenir quelqu'un de plus humble, de plus soumis, de... Reçois cette parole dans ta vie et partage-la à quelqu'un q",
+          "date": "9 déc., 04:29",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 derrière, tu l'as pas mis devant. Dieu ne bénit pas. Il ne bénit pas quand ce n'est pas... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a bes",
+          "date": "9 déc., 04:25",
           "duration": "01:14",
           "duration_seconds": 74,
           "privacy": "Tout le monde",
