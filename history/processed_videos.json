@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-12-08T18:30:35.093216+00:00",
-  "total_processed": 21,
+  "last_updated": "2026-12-09T04:34:25.550077+00:00",
+  "total_processed": 22,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -24,7 +24,8 @@
     "EP50ubfyk7M",
     "gi-7eDu8onc",
     "iuzxnJDm2xo",
-    "_xW7niQVYTk"
+    "_xW7niQVYTk",
+    "8VvjYma3CvQ"
   ],
   "history": [
     {
@@ -1230,6 +1231,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "8VvjYma3CvQ",
+      "title": "Give me the fruit of your blessings, not of what will cause me sorrow | MORNING COMMAND",
+      "url": "https://www.youtube.com/watch?v=8VvjYma3CvQ",
+      "processed_at": "2026-12-09T04:34:25.549988+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 74.64,
+          "hook": "TU N'ES PAS NÉ POUR ACCOMPAGNER LES AUTRES 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.36,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 73.76,
+          "hook": "CETTE PAROLE VA CHANGER TA VIE ✨",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1321,6 +1356,9 @@
     "iuzxnJDm2xo:clip_3",
     "_xW7niQVYTk:clip_1",
     "_xW7niQVYTk:clip_2",
-    "_xW7niQVYTk:clip_3"
+    "_xW7niQVYTk:clip_3",
+    "8VvjYma3CvQ:clip_1",
+    "8VvjYma3CvQ:clip_2",
+    "8VvjYma3CvQ:clip_3"
   ]
 }
