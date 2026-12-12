@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11T08:47:32.074097+00:00",
+  "last_updated": "2026-12-12T04:52:13.487372+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -2794,6 +2794,64 @@
     },
     {
       "timestamp": "2026-12-11T08:47:32.074097+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 130,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 0,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.0,
+        "median_views": 0.0,
+        "zero_view_count": 10,
+        "zero_view_ratio": 1.0,
+        "avg_duration_seconds": 73.9,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 Vous avez vu le nombre de témoignages, il y a beaucoup de guérisons qui sont pas instantanées. Beaucoup... Reçois cette parole dans ta vie et partage-la à que",
+          "date": "9 déc., 20:37",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 de la performance mais qui a déjà été accompli dans le monde invisible. Le vendredi, on viendra juste... Reçois cette parole dans ta vie et partage-la à quelq",
+          "date": "9 déc., 20:33",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 lâcher l'âme tu vas lâcher les émotions. Je parle à toi esprit de rejet. Je parle à toi,... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a be",
+          "date": "9 déc., 20:28",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-12T04:52:13.487372+00:00",
       "status": "critique",
       "kpis": {
         "publications_count": 130,
