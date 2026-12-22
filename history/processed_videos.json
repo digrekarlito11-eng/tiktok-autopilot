@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-12-17T12:43:56.583798+00:00",
-  "total_processed": 25,
+  "last_updated": "2026-12-22T15:24:34.722271+00:00",
+  "total_processed": 26,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -28,7 +28,8 @@
     "8VvjYma3CvQ",
     "blgvcZ3QmRo",
     "NOpx9MW974w",
-    "e0eFIYH_yhc"
+    "e0eFIYH_yhc",
+    "diksEPkJ1yU"
   ],
   "history": [
     {
@@ -1370,6 +1371,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "diksEPkJ1yU",
+      "title": "LE MYSTÈRE ET LA PUISSANCE DES PRIÈRES DE SUPPLICATIONS - Pasteur Yves Castanou",
+      "url": "https://www.youtube.com/watch?v=diksEPkJ1yU",
+      "processed_at": "2026-12-22T15:24:34.722174+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 74.04,
+          "hook": "LA VÉRITÉ SUR LE MARIAGE QUE PERSONNE N'OSE DIRE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.44,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 74.16,
+          "hook": "LA VÉRITÉ SUR LE MARIAGE QUE PERSONNE N'OSE DIRE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1473,6 +1508,9 @@
     "NOpx9MW974w:clip_3",
     "e0eFIYH_yhc:clip_1",
     "e0eFIYH_yhc:clip_2",
-    "e0eFIYH_yhc:clip_3"
+    "e0eFIYH_yhc:clip_3",
+    "diksEPkJ1yU:clip_1",
+    "diksEPkJ1yU:clip_2",
+    "diksEPkJ1yU:clip_3"
   ]
 }
