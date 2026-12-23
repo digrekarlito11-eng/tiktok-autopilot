@@ -1,14 +1,14 @@
 # 🕊️ Rapport Autopilot 24/7 - Prédications & Publications TikTok
-**Dernière exécution :** 22/12/2026 à 22:47 GMT (Fuseau horaire GMT / Abidjan)
-**Statut :** `TOUTES_VIDEOS_TRAITEES`
+**Dernière exécution :** 23/12/2026 à 13:11 GMT (Fuseau horaire GMT / Abidjan)
+**Statut :** `ERREUR : Bibliothèque YouTube temporairement inaccessible`
 **Total prédications traitées :** 26
 **Bibliothèque source :** [Accéder au dossier YouTube](https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ)
 
 ---
 
-## ℹ️ État de la Bibliothèque
-Toutes les prédications actuellement présentes dans la bibliothèque de Karl ont déjà été découpées et transférées.
-Dès que Karl ajoute une nouvelle prédication dans la playlist YouTube, l'Autopilot la traitera automatiquement lors du prochain cycle 24/7 !
+## ⚠️ Incident Temporaire sur ce Cycle
+- **File d'attente :** La prédication reste en file d'attente et sera automatiquement retentée au prochain cycle 24/7.
+- **Suivi :** Si le blocage YouTube persiste sur plusieurs passages, ajoutez optionnellement le secret `YOUTUBE_COOKIES_TEXT` ou relancez un cycle.
 
 ---
 *Généré automatiquement par le CEO Multi-Agents (DevOps-Bot, Media-Bot, Growth-Bot & Gospel Intelligence)*
