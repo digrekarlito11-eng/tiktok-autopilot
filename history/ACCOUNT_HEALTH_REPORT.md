@@ -1,12 +1,12 @@
 # 📊 Rapport Santé & Croissance TikTok 24/7 — Karl
 
-- **Dernière analyse :** 2026-12-22T22:40:14.458202+00:00
+- **Dernière analyse :** 2026-12-23T04:09:42.306347+00:00
 - **État du compte :** 🔴 Action prioritaire requise
 - **Vidéos publiées (TikTok Studio) :** 139 (Brouillons : 0)
 - **Vidéos analysées sur ce relevé :** 10
 
 ## 📈 Chiffres clés
-- **Vues cumulées (échantillon) :** 1 (+1)
+- **Vues cumulées (échantillon) :** 1
 - **J'aime cumulés :** 0
 - **Commentaires cumulés :** 0
 - **Moyenne / Médiane de vues :** 0.1 / 0.0
@@ -22,7 +22,7 @@
 2. Épingler un commentaire-question juste après publication et répondre aux 3 premiers commentaires dans les 30 minutes.
 
 ## ⚙️ Réglages transmis automatiquement à Growth-Bot
-- **Prochain appel à l'action (CTA) :** `Quelle phrase de cette parole t'a le plus touché aujourd'hui ? Dis-le en commentaire 👇📖`
+- **Prochain appel à l'action (CTA) :** `Si tu crois que Dieu agit dans ta saison, écris 'JE REÇOIS' en commentaire 🔥👇`
 - **Cadence recommandée :** 5 vidéos espacées par cycle
 - **Packs de hashtags chrétiens actifs :**
   - Prédication : `#Predication #Evangile #JesusChrist #FoiEnDieu #ChristianTikTok`
