@@ -10,6 +10,7 @@ from .downloader import VideoDownloader
 from .transcriber import VideoTranscriber
 from .clip_extractor import ClipExtractor
 from .growth_optimizer import GrowthOptimizer
+from .editorial_guard import ground_package
 from .video_formatter import VideoFormatter
 from .notifier import TikTokNotifier
 from .tiktok_publisher import TikTokPublisher
@@ -170,11 +171,24 @@ class TikTokPipeline:
         generated_clips = []
         safe_title = self._build_safe_title(video_title)
 
+        used_hooks = set()
+        last_upload = False
         for idx, clip in enumerate(best_clips, start=1):
             print(f"\n🎯 [Orchestrateur] Traitement de l'extrait #{idx} (Score: {clip['score']}, Durée: {clip['duration']}s)")
 
             # Étape 4 : Optimisation virale & Fiche TikTok (Growth-Bot)
-            growth_package = self.growth.generate_growth_package(clip, video_title)
+            growth_package = ground_package(
+                self.growth.generate_growth_package(clip, video_title), clip, used_hooks
+            )
+            if growth_package is None:
+                generated_clips.append({
+                    "clip_number": idx, "start": clip["start"], "end": clip["end"],
+                    "duration": clip["duration"], "hook": None,
+                    "publication": {"status": "editorial_review",
+                                    "reason": "Aucune phrase complète, unique et vérifiable dans le clip."}
+                })
+                continue
+            used_hooks.add(growth_package["hook_evidence"]["key"])
 
             # Étape 5 : Rendu vidéo 9:16 vertical (Media-Bot) avec Branding et Barre de progression
             output_filename = f"tiktok_{safe_title}_clip_{idx}_{int(clip['start'])}s.mp4"
@@ -199,7 +213,7 @@ class TikTokPipeline:
             # Étape 7 : Publication directe ou mise en brouillon TikTok (DevOps-Bot & Publisher)
             pub_result = None
             if self.publish_mode != "none":
-                if idx > 1 and self.publish_mode == "public" and self.upload_delay_seconds > 0:
+                if last_upload and self.publish_mode == "public" and self.upload_delay_seconds > 0:
                     print(f"⏳ [Anti-Rafale] Pause de {self.upload_delay_seconds}s avant l'envoi du clip #{idx} pour éviter le bridage TikTok...")
                     time.sleep(self.upload_delay_seconds)
                 privacy = "PUBLIC_TO_EVERYONE" if self.publish_mode == "public" else "SELF_ONLY"
@@ -208,12 +222,14 @@ class TikTokPipeline:
                     growth_package=growth_package,
                     privacy_level=privacy
                 )
+                last_upload = True
 
             clip_info = {
                 "clip_number": idx,
                 "video_path": final_video_path,
                 "sheet_path": sheet_path,
                 "hook": growth_package["hook_banner"],
+                "hook_evidence": growth_package["hook_evidence"],
                 "caption": growth_package["caption"],
                 "hashtags": growth_package["hashtags"],
                 "start": clip["start"],
@@ -232,9 +248,11 @@ class TikTokPipeline:
 
         # Rapport global
         summary_path = os.path.join(self.output_dir, "tiktok_results.json")
+        rendered_count = sum(bool(clip.get("video_path")) for clip in generated_clips)
         summary_data = {
             "source_title": video_title,
             "clips_count": len(generated_clips),
+            "clips_rendered": rendered_count,
             "theme": self.theme_name,
             "watermark": self.watermark,
             "clips": generated_clips
@@ -242,5 +260,5 @@ class TikTokPipeline:
         with open(summary_path, "w", encoding="utf-8") as f:
             json.dump(summary_data, f, indent=2, ensure_ascii=False)
 
-        print(f"\n🎉 [CEO Orchestrateur] Pipeline terminé ! {len(generated_clips)} vidéo(s) prêtes dans '{self.output_dir}'")
+        print(f"\n🎉 [CEO Orchestrateur] Pipeline terminé ! {rendered_count} vidéo(s) prêtes dans '{self.output_dir}'")
         return summary_data
