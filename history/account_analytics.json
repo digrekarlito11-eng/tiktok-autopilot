@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T03:56:07.541702+00:00",
+  "last_updated": "2026-12-26T12:11:16.646355+00:00",
   "snapshots": [
     {
       "timestamp": "2026-11-18T23:32:14.061582+00:00",
@@ -5056,6 +5056,64 @@
     },
     {
       "timestamp": "2026-12-26T03:56:07.541702+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 139,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 1,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.1,
+        "median_views": 0.0,
+        "zero_view_count": 9,
+        "zero_view_ratio": 0.9,
+        "avg_duration_seconds": 73.7,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 sur la base de ses promesses. Amen. Qu'est-ce que Dieu a dit à ton sujet ? Est-ce que... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
+          "date": "22 déc., 15:15",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 un mariage frappé. J'ai eu un travail frappé. Oh ! Mais est-ce que je parle à quelqu'un ?... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a b",
+          "date": "22 déc., 15:24",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 que tu dis là, c'est ce que Dieu établit. Amen. Dieu a dit ce que vous avez dit,... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoin d'ê",
+          "date": "22 déc., 15:19",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T12:11:16.646355+00:00",
       "status": "critique",
       "kpis": {
         "publications_count": 139,
