@@ -1,65 +1,6 @@
 {
-  "last_updated": "2026-12-27T03:37:26.686869+00:00",
+  "last_updated": "2026-12-27T12:25:06.344852+00:00",
   "snapshots": [
-    {
-      "timestamp": "2026-11-19T05:12:30.648926+00:00",
-      "status": "critique",
-      "kpis": {
-        "publications_count": 85,
-        "drafts_count": 0,
-        "analyzed_videos_count": 10,
-        "total_views": 0,
-        "total_likes": 0,
-        "total_comments": 0,
-        "avg_views": 0.0,
-        "median_views": 0.0,
-        "zero_view_count": 10,
-        "zero_view_ratio": 1.0,
-        "avg_duration_seconds": 105.1,
-        "like_rate_pct": 0.0,
-        "comment_rate_pct": 0.0,
-        "delta_views": 0,
-        "delta_likes": 0,
-        "delta_comments": 0
-      },
-      "active_alerts": [
-        "burst_posting",
-        "zero_views_wall",
-        "low_comments"
-      ],
-      "top_videos": [
-        {
-          "title": "📖 Amen. Amen. Il faut que les gens, pas que dans ta famille, ta famille est trop petite, dans... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a",
-          "date": "19 nov., 00:12",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 une grâce, frère. C'est une grâce. Nous sommes plus Quand je regarde tous mes pasteurs. Tu as combien... Reçois cette parole dans ta vie et partage-la à quelq",
-          "date": "19 nov., 00:08",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 balades ? Il me dit \"Je me balade dans la salle.\" Bon c'est un secret qu'il m'a donné... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
-          "date": "19 nov., 00:03",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        }
-      ]
-    },
     {
       "timestamp": "2026-11-19T14:57:34.967252+00:00",
       "status": "critique",
@@ -5172,6 +5113,64 @@
     },
     {
       "timestamp": "2026-12-27T03:37:26.686869+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 139,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 1,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.1,
+        "median_views": 0.0,
+        "zero_view_count": 9,
+        "zero_view_ratio": 0.9,
+        "avg_duration_seconds": 73.7,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 sur la base de ses promesses. Amen. Qu'est-ce que Dieu a dit à ton sujet ? Est-ce que... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
+          "date": "22 déc., 15:15",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 un mariage frappé. J'ai eu un travail frappé. Oh ! Mais est-ce que je parle à quelqu'un ?... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a b",
+          "date": "22 déc., 15:24",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 que tu dis là, c'est ce que Dieu établit. Amen. Dieu a dit ce que vous avez dit,... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoin d'ê",
+          "date": "22 déc., 15:19",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-27T12:25:06.344852+00:00",
       "status": "critique",
       "kpis": {
         "publications_count": 139,
