@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-12-22T15:24:34.722271+00:00",
-  "total_processed": 26,
+  "last_updated": "2026-12-28T17:17:22.747087+00:00",
+  "total_processed": 27,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -29,7 +29,8 @@
     "blgvcZ3QmRo",
     "NOpx9MW974w",
     "e0eFIYH_yhc",
-    "diksEPkJ1yU"
+    "diksEPkJ1yU",
+    "blQonaNcNbc"
   ],
   "history": [
     {
@@ -1405,6 +1406,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "blQonaNcNbc",
+      "title": "I will not be a vessel for darkness, I was created to carry Christ | MORNING COMMAND",
+      "url": "https://www.youtube.com/watch?v=blQonaNcNbc",
+      "processed_at": "2026-12-28T17:17:22.746980+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 73.72,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.52,
+          "hook": "DIEU A VU TES LARMES CACHÉES : REÇOIS SA GUÉRISON 🕊️",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 74.44,
+          "hook": "LE COMBAT SPIRITUEL QUE BEAUCOUP IGNORENT ⚔️",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1511,6 +1546,9 @@
     "e0eFIYH_yhc:clip_3",
     "diksEPkJ1yU:clip_1",
     "diksEPkJ1yU:clip_2",
-    "diksEPkJ1yU:clip_3"
+    "diksEPkJ1yU:clip_3",
+    "blQonaNcNbc:clip_1",
+    "blQonaNcNbc:clip_2",
+    "blQonaNcNbc:clip_3"
   ]
 }
