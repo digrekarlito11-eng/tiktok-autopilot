@@ -1,8 +1,8 @@
 {
   "playlist_url": "https://youtube.com/playlist?list=PLeK7sB4DCSgs&si=jnf4lYNDP9huFSvJ",
   "playlist_title": "Shorts à Générer",
-  "last_updated": "2026-12-28T17:17:22.747087+00:00",
-  "total_processed": 27,
+  "last_updated": "2026-12-29T01:49:31.848383+00:00",
+  "total_processed": 28,
   "processed_video_ids": [
     "g2cfTnE_Hpw",
     "bAgDOVvr4hQ",
@@ -30,7 +30,8 @@
     "NOpx9MW974w",
     "e0eFIYH_yhc",
     "diksEPkJ1yU",
-    "blQonaNcNbc"
+    "blQonaNcNbc",
+    "Y8kS-pV_bgA"
   ],
   "history": [
     {
@@ -1440,6 +1441,40 @@
           "publication_status": "success"
         }
       ]
+    },
+    {
+      "id": "Y8kS-pV_bgA",
+      "title": "Everything that still resisted you in 2026 becomes ashes under your feet | MORNING COMMAND",
+      "url": "https://www.youtube.com/watch?v=Y8kS-pV_bgA",
+      "processed_at": "2026-12-29T01:49:31.848311+00:00",
+      "delivery_status": "SUCCES",
+      "clips_count": 3,
+      "clips_published": 3,
+      "theme": "gospel",
+      "watermark": "@parole.de.foi",
+      "clips_summary": [
+        {
+          "clip_number": 1,
+          "duration": 74.36,
+          "hook": "LA VÉRITÉ SUR LE MARIAGE QUE PERSONNE N'OSE DIRE ⚡",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 2,
+          "duration": 74.4,
+          "hook": "CETTE PAROLE VA CHANGER TA VIE ✨",
+          "retention": "92%",
+          "publication_status": "success"
+        },
+        {
+          "clip_number": 3,
+          "duration": 73.12,
+          "hook": "LE COMBAT SPIRITUEL QUE BEAUCOUP IGNORENT ⚔️",
+          "retention": "92%",
+          "publication_status": "success"
+        }
+      ]
     }
   ],
   "processed_clip_keys": [
@@ -1549,6 +1584,9 @@
     "diksEPkJ1yU:clip_3",
     "blQonaNcNbc:clip_1",
     "blQonaNcNbc:clip_2",
-    "blQonaNcNbc:clip_3"
+    "blQonaNcNbc:clip_3",
+    "Y8kS-pV_bgA:clip_1",
+    "Y8kS-pV_bgA:clip_2",
+    "Y8kS-pV_bgA:clip_3"
   ]
 }
