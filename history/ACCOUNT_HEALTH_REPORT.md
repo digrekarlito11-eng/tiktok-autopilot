@@ -1,8 +1,8 @@
 # 📊 Rapport Santé & Croissance TikTok 24/7 — Karl
 
-- **Dernière analyse :** 2026-12-29T01:24:00.252181+00:00
+- **Dernière analyse :** 2026-12-29T14:17:20.293117+00:00
 - **État du compte :** 🔴 Action prioritaire requise
-- **Vidéos publiées (TikTok Studio) :** 142 (Brouillons : 0)
+- **Vidéos publiées (TikTok Studio) :** 145 (Brouillons : 0)
 - **Vidéos analysées sur ce relevé :** 10
 
 ## 📈 Chiffres clés
