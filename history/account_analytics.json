@@ -1,65 +1,6 @@
 {
-  "last_updated": "2026-12-28T15:12:28.446560+00:00",
+  "last_updated": "2026-12-29T01:24:00.252181+00:00",
   "snapshots": [
-    {
-      "timestamp": "2026-11-20T23:30:42.024361+00:00",
-      "status": "critique",
-      "kpis": {
-        "publications_count": 88,
-        "drafts_count": 0,
-        "analyzed_videos_count": 10,
-        "total_views": 0,
-        "total_likes": 0,
-        "total_comments": 0,
-        "avg_views": 0.0,
-        "median_views": 0.0,
-        "zero_view_count": 10,
-        "zero_view_ratio": 1.0,
-        "avg_duration_seconds": 91.7,
-        "like_rate_pct": 0.0,
-        "comment_rate_pct": 0.0,
-        "delta_views": 0,
-        "delta_likes": 0,
-        "delta_comments": 0
-      },
-      "active_alerts": [
-        "burst_posting",
-        "zero_views_wall",
-        "low_comments"
-      ],
-      "top_videos": [
-        {
-          "title": "📖 Oh restaure mon âme, restaure nos âmes, restaure l'âme de mon conjoint, de ma famille, de mes parents,... Reçois cette parole dans ta vie et partage-la à quel",
-          "date": "19 nov., 15:34",
-          "duration": "01:13",
-          "duration_seconds": 73,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 es tu tu as le stress, l'agitation, tu ne sais plus te maîtriser. Tu commences à te masturber.... Reçois cette parole dans ta vie et partage-la à quelqu'un qu",
-          "date": "19 nov., 15:29",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 Oh père, pardon pour tous ceux qui ont été offensés. Pardon pour ceux qui ont le cœur endurci,... Reçois cette parole dans ta vie et partage-la à quelqu'un qu",
-          "date": "19 nov., 15:24",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        }
-      ]
-    },
     {
       "timestamp": "2026-11-21T04:55:40.853693+00:00",
       "status": "critique",
@@ -5215,6 +5156,64 @@
         {
           "title": "📖 que tu dis là, c'est ce que Dieu établit. Amen. Dieu a dit ce que vous avez dit,... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoin d'ê",
           "date": "22 déc., 15:19",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-29T01:24:00.252181+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 142,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 1,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.1,
+        "median_views": 0.0,
+        "zero_view_count": 9,
+        "zero_view_ratio": 0.9,
+        "avg_duration_seconds": 73.8,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 sur la base de ses promesses. Amen. Qu'est-ce que Dieu a dit à ton sujet ? Est-ce que... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
+          "date": "22 déc., 15:15",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 jeunesse. Ce que tu es dans ta jeunesse, si tu es le dans ta jeunesse, c'est ça qui... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoin ",
+          "date": "28 déc., 17:17",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 commandeurs. Au matin, je viens témoigner la grandeur de Dieu par rapport à la guérison que j'ai reçu.... Reçois cette parole dans ta vie et partage-la à quel",
+          "date": "28 déc., 17:12",
           "duration": "01:14",
           "duration_seconds": 74,
           "privacy": "Tout le monde",
