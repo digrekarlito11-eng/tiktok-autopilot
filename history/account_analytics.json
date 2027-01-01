@@ -1,64 +1,6 @@
 {
-  "last_updated": "2026-12-31T22:58:56.589214+00:00",
+  "last_updated": "2027-01-01T04:45:37.235231+00:00",
   "snapshots": [
-    {
-      "timestamp": "2026-11-24T03:40:06.426835+00:00",
-      "status": "critique",
-      "kpis": {
-        "publications_count": 100,
-        "drafts_count": 0,
-        "analyzed_videos_count": 10,
-        "total_views": 0,
-        "total_likes": 0,
-        "total_comments": 0,
-        "avg_views": 0.0,
-        "median_views": 0.0,
-        "zero_view_count": 10,
-        "zero_view_ratio": 1.0,
-        "avg_duration_seconds": 73.8,
-        "like_rate_pct": 0.0,
-        "comment_rate_pct": 0.0,
-        "delta_views": 0,
-        "delta_likes": 0,
-        "delta_comments": 0
-      },
-      "active_alerts": [
-        "zero_views_wall",
-        "low_comments"
-      ],
-      "top_videos": [
-        {
-          "title": "📖 pauvreté, serpent de célibat, serpent de voleur de mariage, serpent qui étrangle, voleur de sexe, voleur d'étoile, voleur... Reçois cette parole dans ta vie e",
-          "date": "23 nov., 18:29",
-          "duration": "01:13",
-          "duration_seconds": 73,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 attendez-vous à Dieu et vous verrez la délivrance que l'Éternel vous accordera. Oh Rokaparia Judas et Jérusalem, église... Reçois cette parole dans ta vie et ",
-          "date": "23 nov., 18:24",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        },
-        {
-          "title": "📖 Je rends grâce à Dieu pour ma guérison totale à l'issue de commande au matin de ce jour.... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a be",
-          "date": "23 nov., 18:19",
-          "duration": "01:14",
-          "duration_seconds": 74,
-          "privacy": "Tout le monde",
-          "views": 0,
-          "likes": 0,
-          "comments": 0
-        }
-      ]
-    },
     {
       "timestamp": "2026-11-24T16:45:28.648903+00:00",
       "status": "critique",
@@ -5212,6 +5154,64 @@
         {
           "title": "📖 façon. Et je viens vraiment rendre grâce à Dieu de ce que aujourd'hui ma mère m'a appelé, et... Reçois cette parole dans ta vie et partage-la à quelqu'un qui ",
           "date": "29 déc., 01:44",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-01T04:45:37.235231+00:00",
+      "status": "critique",
+      "kpis": {
+        "publications_count": 145,
+        "drafts_count": 0,
+        "analyzed_videos_count": 10,
+        "total_views": 1,
+        "total_likes": 0,
+        "total_comments": 0,
+        "avg_views": 0.1,
+        "median_views": 0.0,
+        "zero_view_count": 9,
+        "zero_view_ratio": 0.9,
+        "avg_duration_seconds": 73.8,
+        "like_rate_pct": 0.0,
+        "comment_rate_pct": 0.0,
+        "delta_views": 0,
+        "delta_likes": 0,
+        "delta_comments": 0
+      },
+      "active_alerts": [
+        "zero_views_wall",
+        "low_comments"
+      ],
+      "top_videos": [
+        {
+          "title": "📖 sur la base de ses promesses. Amen. Qu'est-ce que Dieu a dit à ton sujet ? Est-ce que... Reçois cette parole dans ta vie et partage-la à quelqu'un qui a besoi",
+          "date": "",
+          "duration": "01:14",
+          "duration_seconds": 74,
+          "privacy": "Tout le monde",
+          "views": 1,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 Nous te louons pour le don du Saint-Esprit. Jésus, pour le secours du Saint-Esprit, Jésus, pour l'assistance du... Reçois cette parole dans ta vie et partage-",
+          "date": "",
+          "duration": "01:13",
+          "duration_seconds": 73,
+          "privacy": "Tout le monde",
+          "views": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "title": "📖 façon. Et je viens vraiment rendre grâce à Dieu de ce que aujourd'hui ma mère m'a appelé, et... Reçois cette parole dans ta vie et partage-la à quelqu'un qui ",
+          "date": "",
           "duration": "01:14",
           "duration_seconds": 74,
           "privacy": "Tout le monde",
