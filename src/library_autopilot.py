@@ -197,7 +197,7 @@ class LibraryAutopilot:
     def get_unprocessed_videos(self) -> List[Dict[str, Any]]:
         """Filtre les prédications pour ne conserver que celles pas encore traitées."""
         all_items = self.fetch_playlist_items()
-        processed_ids = set(self.history_data.get("processed_video_ids", []))
+        processed_ids = set(self.history_data.get("processed_video_ids", [])) | set(self.history_data.get("editorial_review_video_ids", []))
         unprocessed = [v for v in all_items if v["id"] not in processed_ids]
         print(f"📊 [Autopilot] Bilan bibliothèque : {len(unprocessed)} en attente / {len(all_items)} total.")
         return unprocessed
@@ -239,7 +239,7 @@ class LibraryAutopilot:
                 f"- **Destination :** {dest_text}",
                 "",
                 f"### 📋 Liste des {len(clips_info)} Shorts Générés avec Gospel Intelligence",
-                f"| # | Durée | Accroche (Hook) | Cible Rétention | {col_status} |",
+                f"| # | Durée | Accroche (Hook) | Score interne (non mesuré) | {col_status} |",
                 "|---|---|---|---|---|"
             ])
 
@@ -247,7 +247,9 @@ class LibraryAutopilot:
                 pub = c.get("publication") or {}
                 pub_status = pub.get("status", "prêt")
                 if pub_status == "success":
-                    badge = "✅ Publié sur TikTok" if self.publish_mode == "public" else "✅ Déposé dans Brouillons"
+                    badge = "✅ Envoi signalé, lien non vérifié" if self.publish_mode == "public" else "✅ Dépôt signalé"
+                elif pub_status == "editorial_review":
+                    badge = "⏸ À relire, non envoyé"
                 elif pub_status == "completed_with_screenshots":
                     badge = "📸 Envoyé (Vérifier captures)"
                 elif pub_status == "auth_error":
@@ -259,10 +261,12 @@ class LibraryAutopilot:
                 else:
                     badge = "📁 Fichier Prêt (Archive ZIP)"
                 lines.append(
-                    f"| Clip {c.get('clip_number')} | {int(c.get('duration', 0))}s | **{c.get('hook')}** | {c.get('retention', '85%')} | {badge} |"
+                    f"| Clip {c.get('clip_number')} | {int(c.get('duration', 0))}s | **{c.get('hook') or '—'}** | {c.get('retention', '—')} | {badge} |"
                 )
 
-            if status == "EN_ATTENTE_SESSION":
+            if status == "REVUE_EDITORIALE":
+                lines.append("Aucun clip envoyé. La source est mise de côté pour une relecture éditoriale.")
+            elif status == "EN_ATTENTE_SESSION":
                 target_dest_phrase = "sur ton TikTok" if self.publish_mode == "public" else "dans tes Brouillons TikTok"
                 lines.extend([
                     "",
@@ -285,7 +289,7 @@ class LibraryAutopilot:
                 lines.extend([
                     "",
                     "### 🚀 Publication Directe Activée pour Karl",
-                    "1. Ouvre ton profil TikTok : les Shorts validés sont déjà en ligne sur ton fil public !",
+                    "1. Vérifie les envois signalés dans TikTok Studio ; le rapport ne confirme pas leur visibilité.",
                     "2. Chaque vidéo contient son accroche visuelle, ses sous-titres Gospel Gold et ses nouveaux hashtags chrétiens ciblés (#Predication, #Priere, #Gospel, #JesusChrist, #FoiEnDieu).",
                     "3. L'Autopilot continuera automatiquement au prochain cycle (06h00 & 18h00 GMT).",
                     ""
@@ -315,8 +319,8 @@ class LibraryAutopilot:
         else:
             lines.extend([
                 "## ℹ️ État de la Bibliothèque",
-                "Toutes les prédications actuellement présentes dans la bibliothèque de Karl ont déjà été découpées et transférées.",
-                "Dès que Karl ajoute une nouvelle prédication dans la playlist YouTube, l'Autopilot la traitera automatiquement lors du prochain cycle 24/7 !",
+                "Le registre des sources ne prouve pas la publication de chaque clip.",
+                "Aucune nouvelle prédication admissible pour ce cycle. Les sources en relecture restent à part.",
                 ""
             ])
 
@@ -365,7 +369,7 @@ class LibraryAutopilot:
                     "duration": 0
                 }
         else:
-            processed_ids = set(self.history_data.get("processed_video_ids", []))
+            processed_ids = set(self.history_data.get("processed_video_ids", [])) | set(self.history_data.get("editorial_review_video_ids", []))
             for item in all_items:
                 if item["id"] not in processed_ids:
                     target_video = item
@@ -412,8 +416,16 @@ class LibraryAutopilot:
             delivered_count = sum(1 for st in statuses if st == "success")
             has_auth_error = any(st in ("auth_error", "ready_to_publish") for st in statuses)
 
-            if self.publish_mode == "none":
-                cycle_success = len(clips) > 0
+            blocked_count = statuses.count("editorial_review")
+            rendered_count = len(clips) - blocked_count
+            if blocked_count and blocked_count == len(clips):
+                cycle_success = False
+                report_status = "REVUE_EDITORIALE"
+                pending = self.history_data.setdefault("editorial_review_video_ids", [])
+                if target_video["id"] not in pending:
+                    pending.append(target_video["id"])
+            elif self.publish_mode == "none":
+                cycle_success = rendered_count > 0
                 report_status = "SUCCES" if cycle_success else "ERREUR"
             else:
                 cycle_success = delivered_count > 0
@@ -432,7 +444,7 @@ class LibraryAutopilot:
             for idx_c, c in enumerate(clips, start=1):
                 c_num = c.get("clip_number") or idx_c
                 pub_st = (c.get("publication") or {}).get("status", "ready")
-                if self.publish_mode == "none" or pub_st == "success":
+                if (self.publish_mode == "none" and pub_st != "editorial_review") or pub_st == "success":
                     clip_key = f"{v_id}:clip_{c_num}"
                     if clip_key not in self.history_data["processed_clip_keys"]:
                         self.history_data["processed_clip_keys"].append(clip_key)
@@ -440,7 +452,7 @@ class LibraryAutopilot:
             if cycle_success:
                 if v_id not in self.history_data["processed_video_ids"]:
                     self.history_data["processed_video_ids"].append(v_id)
-            else:
+            elif report_status != "REVUE_EDITORIALE":
                 print(
                     f"⚠️ [CEO Autopilot] Vidéo '{v_id}' conservée en file d'attente "
                     f"(statut : {report_status}) — réessai automatique dès que la session TikTok sera valide."
@@ -461,6 +473,7 @@ class LibraryAutopilot:
                         "clip_number": c.get("clip_number"),
                         "duration": c.get("duration"),
                         "hook": c.get("hook"),
+                        "hook_evidence": c.get("hook_evidence"),
                         "retention": c.get("retention"),
                         "publication_status": (c.get("publication") or {}).get("status", "ready")
                     }
@@ -485,15 +498,18 @@ class LibraryAutopilot:
                 return {
                     "status": "success",
                     "video": target_video,
-                    "clips_generated": len(clips),
+                    "clips_generated": rendered_count,
                     "clips_published": delivered_count,
                 }
+
+            if report_status == "REVUE_EDITORIALE":
+                return {"status": "editorial_review", "video": target_video, "clips_generated": 0, "clips_published": 0}
 
             print(f"\n⚠️ [CEO Autopilot] {len(clips)} clip(s) prêt(s) en archive, mais 0 transféré(s) vers TikTok Studio ({report_status}).")
             return {
                 "status": "auth_error" if has_auth_error else "publish_failed",
                 "video": target_video,
-                "clips_generated": len(clips),
+                "clips_generated": rendered_count,
                 "clips_published": 0,
             }
         except Exception as e:

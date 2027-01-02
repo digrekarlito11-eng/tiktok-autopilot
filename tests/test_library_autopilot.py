@@ -135,7 +135,7 @@ def test_generate_markdown_report_public_mode(tmp_path):
     with open(report_file, "r", encoding="utf-8") as f:
         content = f.read()
     assert "Publication Directe sur TikTok 🚀" in content
-    assert "✅ Publié sur TikTok" in content
+    assert "✅ Envoi signalé, lien non vérifié" in content
     assert "Publication Directe Activée" in content
 
 

@@ -232,11 +232,10 @@ class GrowthOptimizer:
 {slots_str}
 
 📈 CONSEILS D'OPTIMISATION GROWTH-BOT :
-- Rétention estimée : {package.get('estimated_retention', 'N/A')}
+- Score interne (pas une mesure de visionnage) : {package.get('estimated_retention', 'N/A')}
 - Appel à l'action : {package.get('cta', '')}
 - Ciblage géographique (location_focus) : {package.get('location_focus', "Côte d'Ivoire (GMT / Abidjan) & Diaspora")}
 - Conversion : Oriente le trafic vers {package.get('karl_studio_link', 'https://digrekarlito11-eng.github.io/karl-studio/')}
-- Règle d'or : Réponds aux 3 premiers commentaires dans les 30 premières minutes pour déclencher l'algorithme "Pour Toi" !
 
 ============================================================
 """

@@ -201,7 +201,7 @@ class TestRealWorldPreachingWorkflow:
         assert len(results["clips"]) == 1
 
         clip_info = results["clips"][0]
-        assert clip_info["hook"] == "ÉCOUTE CE MESSAGE PROPHÉTIQUE 🕊️"
+        assert clip_info["hook"] == clip_info["hook_evidence"]["quote"]
         assert "#JesusChrist" in clip_info["hashtags"]
         assert "#FoiEnDieu" in clip_info["hashtags"]
         assert len(clip_info["hashtags"]) == 5
@@ -228,8 +228,8 @@ class TestRealWorldPreachingWorkflow:
         sheet_path = clip_info["sheet_path"]
         assert os.path.exists(sheet_path)
         sheet_text = open(sheet_path, "r", encoding="utf-8").read()
-        assert "ÉCOUTE CE MESSAGE PROPHÉTIQUE 🕊️" in sheet_text
-        assert "Écris 'AMEN' en commentaire pour sceller cette bénédiction 👇" in sheet_text
+        assert clip_info["hook"] in sheet_text
+        assert "Quel passage te parle dans cet extrait ?" in sheet_text
         assert "Côte d'Ivoire (GMT / Abidjan)" in sheet_text
         assert "05h30 - 06h45 GMT" in sheet_text
         assert "https://digrekarlito11-eng.github.io/karl-studio/" in sheet_text
